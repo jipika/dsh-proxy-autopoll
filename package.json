@@ -1,0 +1,27 @@
+{
+  "name": "dsh-proxy-autopoll",
+  "version": "0.1.0",
+  "description": "给 @tr1v3r/dsh-proxy 的 system 模式加轮询：定期 scutil --proxy，系统代理变了就重装 undici 全局 dispatcher（Clash 开即走代理、关即直连）。附带客户端显示补丁：隐藏侧栏地球按钮、设置页的路由快照段落与刷新按钮。",
+  "type": "module",
+  "license": "MIT",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web"
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "README.md",
+    "cordis.patch.yml"
+  ]
+}
