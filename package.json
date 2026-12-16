@@ -22,6 +22,12 @@
     "lib/index.js",
     "lib/client.js",
     "README.md",
-    "cordis.patch.yml"
-  ]
+    "cordis.patch.yml",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jipika/dsh-proxy-autopoll.git"
+  },
+  "homepage": "https://github.com/jipika/dsh-proxy-autopoll#readme"
 }
